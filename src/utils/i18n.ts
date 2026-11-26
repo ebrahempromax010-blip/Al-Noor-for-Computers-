@@ -1,0 +1,71 @@
+import { Language } from '../types/store';
+
+export const UI_COPY = {
+  ar: {
+    installApp: 'تثبيت التطبيق',
+    installedBadge: 'مثبت',
+    searchPlaceholder: 'ابحث عن منتجك...',
+    homeTab: 'الرئيسية',
+    catalogTab: 'كمبيوترات وإكسسوارات',
+    cartTab: 'سلة المشتريات',
+    adminTab: 'الإدارة',
+    allCategory: 'الجميع',
+    computersCategory: 'كمبيوترات',
+    accessoriesCategory: 'إكسسوارات',
+    offersCategory: 'العروض',
+    sortLabel: 'ترتيب حسب',
+    sortLatest: 'الأحدث',
+    sortPriceAsc: 'السعر من الأقل للأعلى',
+    sortPriceDesc: 'السعر من الأعلى للأقل',
+    sortOffersOnly: 'العروض والخصومات فقط',
+    addToCart: 'أضف للسلة',
+    outOfStock: 'نفذت الكمية',
+    deleteFromCart: 'حذف المنتج',
+    checkoutBtn: 'إتمام عملية الشراء',
+    submitOrderBtn: 'إرسال الطلب',
+    orderSuccessMsg: 'تم إرسال طلبك بنجاح! سيتم الرد عليك قريباً، من فضلك انتظر',
+    desktopOnlyAlert:
+      'مركز تحميل وتحديث أنظمة الويندوز والماك متاح فقط عند فتح الموقع من جهاز كمبيوتر',
+    osCenterTitle: 'مركز التحديثات وتحميل الأنظمة الرسمية',
+    settingsTitle: 'الإعدادات وخدمة العملاء الذكية',
+    restockNewAlert: 'بشرى سارة! توفر المنتج الذي سألت عنه:',
+    emptyCatalog: 'لا توجد منتجات مطابقة لبحثك حالياً.',
+    resetFilters: 'إعادة ضبط الفلاتر',
+  },
+  en: {
+    installApp: 'Install App',
+    installedBadge: 'Installed',
+    searchPlaceholder: 'Search for your product...',
+    homeTab: 'Home',
+    catalogTab: 'PCs & Accessories',
+    cartTab: 'Cart',
+    adminTab: 'Admin',
+    allCategory: 'All',
+    computersCategory: 'Computers',
+    accessoriesCategory: 'Accessories',
+    offersCategory: 'Offers',
+    sortLabel: 'Sort by',
+    sortLatest: 'Latest',
+    sortPriceAsc: 'Price: Low to High',
+    sortPriceDesc: 'Price: High to Low',
+    sortOffersOnly: 'Offers & Discounts Only',
+    addToCart: 'Add to Cart',
+    outOfStock: 'Out of Stock',
+    deleteFromCart: 'Remove Item',
+    checkoutBtn: 'Proceed to Checkout',
+    submitOrderBtn: 'Submit Order',
+    orderSuccessMsg:
+      'Your order has been sent successfully! We will contact you shortly, please wait.',
+    desktopOnlyAlert:
+      'The Windows & macOS official download and update center is only available when opening the site from a computer.',
+    osCenterTitle: 'Official OS Downloads & Updates Center',
+    settingsTitle: 'Settings & Smart AI Support',
+    restockNewAlert: 'Good news! A product you asked about is now back in stock:',
+    emptyCatalog: 'No matching products found right now.',
+    resetFilters: 'Reset Filters',
+  },
+} as const;
+
+export function t(lang: Language) {
+  return UI_COPY[lang];
+}
